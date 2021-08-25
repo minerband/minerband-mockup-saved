@@ -24,8 +24,8 @@
     <title>Minerband - Calculer votre hash et informez vous sur la crypto !</title>
 </head>
 <body class="leading-normal tracking-normal text-white gradient bg-black"
-      style="font-family: 'BrownStd Regular', sans-serif;">
-<!-- This example requires Tailwind CSS v2.0+ -->
+      style="font-family: 'BrownStd Regular', sans-serif;"
+><!-- This example requires Tailwind CSS v2.0+ -->
 <nav class="fixed z-30 w-full">
     <div class="max-w-7xl mx-auto px-2 sm:px-6 lg:px-8">
         <div class="relative flex items-center justify-between h-16">
@@ -83,19 +83,31 @@
 
     <!-- Mobile menu, show/hide based on menu state. -->
     <div class="md:hidden" id="mobile-menu">
-        <div class="px-2 pt-2 pb-3 space-y-1 bg-white bg-opacity-50 backdrop-filter backdrop-blur-md rounded-md mx-2">
-            <!-- Current: "bg-gray-900 text-white", Default: "text-gray-300 hover:bg-gray-700 hover:text-white" -->
-            <a href="#" class="bg-gray-900 text-white block px-3 py-2 rounded-md text-base font-medium"
-               aria-current="page">Dashboard</a>
+        <div class="px-2 pt-4 pb-3 space-y-4 bg-opacity-50 backdrop-filter backdrop-blur-sm rounded-md mx-2"
+             style="background-color: rgba(33,19,97,0.9);">
+            <div class="flex items-center relative space-x-4 justify-center ">
+                <a href="connexion.html" class="rounded-md bg-white py-2 px-4 text-black">
+                    Se connecter
+                </a>
+                <a href="connexion.html" class="rounded-md bg-white py-2 px-4 text-black">
+                    S'inscrire
+                </a>
+            </div>
+            <div class="w-full py-2">
+                <div class="h-0.5 opacity-25 mx-auto w-64 my-0 py-0" style="background-color: #6BC4CA;"></div>
+            </div>
+            <div class="space-y-1">
+                <!-- Current: "bg-gray-900 text-white", Default: "text-gray-300 hover:bg-gray-700 hover:text-white" -->
+                <a href="#" class="text-white block px-3 py-1 text-base font-medium"
+                   aria-current="page"
+                >Calculateur</a>
 
-            <a href="#"
-               class="text-gray-700 hover:bg-gray-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Team</a>
+                <a href="#"
+                   class="text-gray-300 hover:text-white block px-3 py-1 rounded-md text-base font-medium">Calculatrice</a>
 
-            <a href="#"
-               class="text-gray-700 hover:bg-gray-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Projects</a>
-
-            <a href="#"
-               class="text-gray-700 hover:bg-gray-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Calendar</a>
+                <a href="#"
+                   class="text-gray-300 hover:text-white block px-3 py-1 rounded-md text-base font-medium">Blog</a>
+            </div>
         </div>
     </div>
 </nav>
@@ -479,89 +491,5 @@
         </div>
     </div>
 </section>
-
-<script>
-    var scrollpos = window.scrollY;
-    var header = document.getElementById("header");
-    var navcontent = document.getElementById("nav-content");
-    var navaction = document.getElementById("navAction");
-    var brandname = document.getElementById("brandname");
-    var toToggle = document.querySelectorAll(".toggleColour");
-
-    document.addEventListener("scroll", function () {
-        /*Apply classes for slide in bar*/
-        scrollpos = window.scrollY;
-
-        if (scrollpos > 10) {
-            header.classList.add("bg-white");
-            navaction.classList.remove("bg-white");
-            navaction.classList.add("gradient");
-            navaction.classList.remove("text-gray-800");
-            navaction.classList.add("text-white");
-            //Use to switch toggleColour colours
-            for (var i = 0; i < toToggle.length; i++) {
-                toToggle[i].classList.add("text-gray-800");
-                toToggle[i].classList.remove("text-white");
-            }
-            header.classList.add("shadow");
-            navcontent.classList.remove("bg-gray-100");
-            navcontent.classList.add("bg-white");
-        } else {
-            header.classList.remove("bg-white");
-            navaction.classList.remove("gradient");
-            navaction.classList.add("bg-white");
-            navaction.classList.remove("text-white");
-            navaction.classList.add("text-gray-800");
-            //Use to switch toggleColour colours
-            for (var i = 0; i < toToggle.length; i++) {
-                toToggle[i].classList.add("text-white");
-                toToggle[i].classList.remove("text-gray-800");
-            }
-
-            header.classList.remove("shadow");
-            navcontent.classList.remove("bg-white");
-            navcontent.classList.add("bg-gray-100");
-        }
-    });
-</script>
-<script>
-    /*Toggle dropdown list*/
-    /*https://gist.github.com/slavapas/593e8e50cf4cc16ac972afcbad4f70c8*/
-
-    var navMenuDiv = document.getElementById("nav-content");
-    var navMenu = document.getElementById("nav-toggle");
-
-    document.onclick = check;
-
-    function check(e) {
-        var target = (e && e.target) || (event && event.srcElement);
-
-        //Nav Menu
-        if (!checkParent(target, navMenuDiv)) {
-            // click NOT on the menu
-            if (checkParent(target, navMenu)) {
-                // click on the link
-                if (navMenuDiv.classList.contains("hidden")) {
-                    navMenuDiv.classList.remove("hidden");
-                } else {
-                    navMenuDiv.classList.add("hidden");
-                }
-            } else {
-                // click both outside link and outside menu, hide menu
-                navMenuDiv.classList.add("hidden");
-            }
-        }
-    }
-
-    function checkParent(t, elm) {
-        while (t.parentNode) {
-            if (t == elm) {
-                return true;
-            }
-            t = t.parentNode;
-        }
-        return false;
-    }
-</script>
 </body>
 </html>
