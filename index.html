@@ -29,7 +29,7 @@
 <nav class="fixed z-30 w-full">
     <div class="max-w-7xl mx-auto px-2 sm:px-6 lg:px-8">
         <div class="relative flex items-center justify-between h-16">
-            <div class="absolute inset-y-0 left-0 flex items-center sm:hidden">
+            <div class="absolute inset-y-0 left-0 flex items-center md:hidden">
                 <!-- Mobile menu button-->
                 <button type="button"
                         class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-white hover:bg-gray-700 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-white"
@@ -47,7 +47,7 @@
                     </svg>
                 </button>
             </div>
-            <div class="flex-1 flex items-center justify-center sm:items-stretch sm:justify-start">
+            <div class="flex-1 flex items-center justify-center md:items-stretch md:justify-start">
                 <div class="flex-shrink-0 flex items-center">
                     <a href="/">
                         <img class="block lg:hidden h-8 w-auto"
@@ -57,23 +57,20 @@
                              alt="Workflow">
                     </a>
                 </div>
-                <div class="hidden sm:block sm:ml-6">
+                <div class="hidden md:block md:ml-6">
                     <div class="flex space-x-4 text-sm">
                         <!-- Current: "bg-gray-900 text-white", Default: "text-gray-300 hover:bg-gray-700 hover:text-white" -->
-                        <a href="#" class="text-white border-b-2 px-3 py-2 font-medium">Accueil</a>
+                        <a href="#" class="text-white border-b-2 px-3 py-2 font-medium">Calculatrice</a>
 
                         <a href="#"
-                           class="text-gray-300 hover:border-b-2 hover:text-white px-3 py-2 font-medium">Team</a>
+                           class="text-gray-300 hover:border-b-2 hover:text-white px-3 py-2 font-medium">Comparateur</a>
 
                         <a href="#"
-                           class="text-gray-300 hover:border-b-2 hover:text-white px-3 py-2 font-medium">Projects</a>
-
-                        <a href="#"
-                           class="text-gray-300 hover:border-b-2 hover:text-white px-3 py-2 font-medium">Calendar</a>
+                           class="text-gray-300 hover:border-b-2 hover:text-white px-3 py-2 font-medium">Blog</a>
                     </div>
                 </div>
             </div>
-            <div class="absolute inset-y-0 right-0 flex items-center pr-2 sm:static sm:inset-auto sm:ml-6 sm:pr-0 space-x-4 hidden sm:flex">
+            <div class="absolute inset-y-0 right-0 flex items-center pr-2 sm:static sm:inset-auto sm:ml-6 sm:pr-0 space-x-4 hidden md:flex">
                 <a href="connexion.html" class="rounded-md py-2 px-4 text-white">
                     Se connecter
                 </a>
@@ -85,20 +82,20 @@
     </div>
 
     <!-- Mobile menu, show/hide based on menu state. -->
-    <div class="sm:hidden" id="mobile-menu">
-        <div class="px-2 pt-2 pb-3 space-y-1">
+    <div class="md:hidden" id="mobile-menu">
+        <div class="px-2 pt-2 pb-3 space-y-1 bg-white bg-opacity-50 backdrop-filter backdrop-blur-md rounded-md mx-2">
             <!-- Current: "bg-gray-900 text-white", Default: "text-gray-300 hover:bg-gray-700 hover:text-white" -->
             <a href="#" class="bg-gray-900 text-white block px-3 py-2 rounded-md text-base font-medium"
                aria-current="page">Dashboard</a>
 
             <a href="#"
-               class="text-gray-300 hover:bg-gray-700 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Team</a>
+               class="text-gray-700 hover:bg-gray-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Team</a>
 
             <a href="#"
-               class="text-gray-300 hover:bg-gray-700 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Projects</a>
+               class="text-gray-700 hover:bg-gray-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Projects</a>
 
             <a href="#"
-               class="text-gray-300 hover:bg-gray-700 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Calendar</a>
+               class="text-gray-700 hover:bg-gray-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Calendar</a>
         </div>
     </div>
 </nav>
