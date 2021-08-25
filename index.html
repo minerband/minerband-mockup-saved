@@ -27,7 +27,7 @@
       style="font-family: 'BrownStd Regular', sans-serif;"
 ><!-- This example requires Tailwind CSS v2.0+ -->
 <nav class="fixed z-30 w-full">
-    <div class="max-w-7xl mx-auto px-2 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto px-2 sm:px-6 lg:px-8" id="nav">
         <div class="relative flex items-center justify-between h-16">
             <div class="absolute inset-y-0 left-0 flex items-center md:hidden">
                 <!-- Mobile menu button-->
@@ -111,7 +111,7 @@
         </div>
     </div>
 </nav>
-<div class="pt-24">
+<div class="pt-24" id="first-section">
     <div class="container px-3 mx-auto flex flex-wrap flex-col md:flex-row items-center">
         <!--Left Col-->
         <div class="flex flex-col w-full md:w-2/5 justify-center items-start text-center md:text-left">
@@ -491,5 +491,19 @@
         </div>
     </div>
 </section>
+
+<script>
+    let myNav = document.getElementById('nav');
+    let first_section = document.getElementById('first-section');
+    window.onscroll = function () {
+        "use strict";
+        if (document.body.scrollTop >= first_section.offsetHeight || document.documentElement.scrollTop >= first_section.offsetHeight ) {
+            myNav.style.backgroundColor = "#211361";
+        }
+        else {
+            myNav.style.backgroundColor = "transparent"
+        }
+    };
+</script>
 </body>
 </html>
