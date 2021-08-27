@@ -8,29 +8,19 @@
     <meta name="keywords" content=""/>
     <meta name="author" content=""/>
     <link rel="stylesheet" href="./public/build/app.css"/>
-<!--    <link rel="stylesheet" href="./public/build/font.css"/>-->
-    <!--Replace with your tailwind.css once created-->
     <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,700" rel="stylesheet"/>
-    <!-- Define your gradient here - use online tools to find a gradient matching your branding-->
     <style>
-        .gradient {
-            background: radial-gradient(at top left, #6BC4CA -10%, #211361 22%, #211361 72%, #422665 100%);
-        }
-
         .bg-minerband {
             background-color: #211361;
         }
     </style>
     <title>Minerband - Calculer votre hash et informez vous sur la crypto !</title>
 </head>
-<body class="leading-normal tracking-normal text-white gradient bg-black"
-      style="font-family: 'BrownStd Regular', sans-serif;"
-><!-- This example requires Tailwind CSS v2.0+ -->
+<body class="leading-normal tracking-normal text-white gradient bg-black">
 <nav class="fixed z-30 w-full" id="nav">
     <div class="max-w-7xl mx-auto px-2 sm:px-6 lg:px-8">
         <div class="relative flex items-center justify-between h-16">
             <div class="absolute inset-y-0 left-0 flex items-center md:hidden">
-                <!-- Mobile menu button-->
                 <button type="button"
                         class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-white hover:bg-gray-700 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-white"
                         aria-controls="mobile-menu" aria-expanded="false">
@@ -59,7 +49,6 @@
                 </div>
                 <div class="hidden md:block md:ml-6">
                     <div class="flex space-x-4 text-sm">
-                        <!-- Current: "bg-gray-900 text-white", Default: "text-gray-300 hover:bg-gray-700 hover:text-white" -->
                         <a href="#" class="text-white border-b-2 px-3 py-2 font-medium">Calculatrice</a>
 
                         <a href="#"
@@ -81,42 +70,37 @@
         </div>
     </div>
 
-    <!-- Mobile menu, show/hide based on menu state. -->
-    <div class="md:hidden" id="mobile-menu">
-        <div class="px-2 pt-4 pb-3 space-y-4 bg-opacity-50 backdrop-filter backdrop-blur-sm rounded-b-md"
-             style="background-color: rgba(33,19,97,0.9);">
-            <div class="flex items-center relative space-x-4 justify-center ">
-                <a href="connexion.html" class="rounded-md bg-white py-2 px-4 text-black">
-                    Se connecter
-                </a>
-                <a href="connexion.html" class="rounded-md bg-white py-2 px-4 text-black">
-                    S'inscrire
-                </a>
-            </div>
-            <div class="w-full py-2">
-                <div class="h-0.5 opacity-25 mx-auto w-64 my-0 py-0" style="background-color: #6BC4CA;"></div>
-            </div>
-            <div class="space-y-1">
-                <!-- Current: "bg-gray-900 text-white", Default: "text-gray-300 hover:bg-gray-700 hover:text-white" -->
-                <a href="#" class="text-white block px-3 py-1 text-base font-medium"
-                   aria-current="page"
-                >Calculateur</a>
+<!--    <div class="md:hidden" id="mobile-menu">-->
+<!--        <div class="px-2 pt-4 pb-3 space-y-4 bg-minerband bg-opacity-90 backdrop-filter backdrop-blur-sm rounded-b-md">-->
+<!--            <div class="flex items-center relative space-x-4 justify-center ">-->
+<!--                <a href="connexion.html" class="rounded-md bg-white py-2 px-4 text-black">-->
+<!--                    Se connecter-->
+<!--                </a>-->
+<!--                <a href="connexion.html" class="rounded-md bg-white py-2 px-4 text-black">-->
+<!--                    S'inscrire-->
+<!--                </a>-->
+<!--            </div>-->
+<!--            <div class="w-full py-2">-->
+<!--                <div class="h-0.5 opacity-25 mx-auto w-64 my-0 py-0 bg-minerband-cyan"></div>-->
+<!--            </div>-->
+<!--            <div class="space-y-1">-->
+<!--                <a href="#" class="text-white block px-3 py-1 text-base font-medium"-->
+<!--                   aria-current="page"-->
+<!--                >Calculateur</a>-->
 
-                <a href="#"
-                   class="text-gray-300 hover:text-white block px-3 py-1 rounded-md text-base font-medium">Calculatrice</a>
+<!--                <a href="#"-->
+<!--                   class="text-gray-300 hover:text-white block px-3 py-1 rounded-md text-base font-medium">Calculatrice</a>-->
 
-                <a href="#"
-                   class="text-gray-300 hover:text-white block px-3 py-1 rounded-md text-base font-medium">Blog</a>
-            </div>
-        </div>
-    </div>
+<!--                <a href="#"-->
+<!--                   class="text-gray-300 hover:text-white block px-3 py-1 rounded-md text-base font-medium">Blog</a>-->
+<!--            </div>-->
+<!--        </div>-->
+<!--    </div>-->
 </nav>
 <div class="pt-24" id="first-section">
     <div class="container px-3 mx-auto flex flex-wrap flex-col md:flex-row items-center">
-        <!--Left Col-->
         <div class="flex flex-col w-full md:w-2/5 justify-center items-start text-center md:text-left">
-            <h1 class="lowercase my-4 text-5xl font-bold leading-tight"
-                style="font-family: 'BrownStd Bold', sans-serif; font-size: 72px;">
+            <h1 class="lowercase my-4 text-center w-full md:text-left text-6xl md:text-7xl font-bold leading-tight">
                 Minerband
             </h1>
             <p class="leading-normal text-2xl mb-8">
@@ -159,7 +143,7 @@
 <section class="bg-white border-b py-8">
     <div class="container max-w-5xl mx-auto m-8">
         <h2 class="w-full my-2 text-5xl font-bold leading-tight text-center text-gray-800">
-            Calculatrice <span style="color: #6BC4CA;">hash</span>
+            Calculatrice <span class="text-minerband-cyan">hash</span>
         </h2>
         <div class="w-full mb-4">
             <div class="h-1 mx-auto gradient w-64 opacity-25 my-0 py-0 rounded-t"></div>
@@ -173,8 +157,8 @@
                     Vérifiez les gains potentiels de votre matériel grâce à notre calculateur de hash mis à jour en
                     temps réel
                 </p>
-                <a href="hash.html" style="background: #211361;"
-                   class="text-white mx-auto lg:mx-0 hover:underline font-bold rounded-full my-6 py-4 px-8 shadow-lg focus:outline-none focus:shadow-outline transform transition hover:scale-105 duration-300 ease-in-out">
+                <a href="hash.html"
+                   class="bg-minerband text-white mx-auto lg:mx-0 hover:underline font-bold rounded-full my-6 py-4 px-8 shadow-lg focus:outline-none focus:shadow-outline transform transition hover:scale-105 duration-300 ease-in-out">
                     Calculer votre hash
                 </a>
             </div>
@@ -194,8 +178,8 @@
                     <p class="text-gray-600 mb-8">
                         Comparez les gains potentiels de votre matériel avec d'autres composants
                     </p>
-                    <a href="comparer.html" style="background: #211361;"
-                       class="text-white mx-auto lg:mx-0 hover:underline font-bold rounded-full my-6 py-4 px-8 shadow-lg focus:outline-none focus:shadow-outline transform transition hover:scale-105 duration-300 ease-in-out">
+                    <a href="comparer.html"
+                       class="bg-minerband text-white mx-auto lg:mx-0 hover:underline font-bold rounded-full my-6 py-4 px-8 shadow-lg focus:outline-none focus:shadow-outline transform transition hover:scale-105 duration-300 ease-in-out">
                         Comparez votre matériel
                     </a>
                 </div>
@@ -206,7 +190,7 @@
 <section class="bg-white border-b py-8">
     <div class="container mx-auto flex flex-wrap py-4">
         <h2 class="w-full my-2 text-5xl font-bold leading-tight text-center text-gray-800">
-            Dernières <span style="color: #6BC4CA;">actualités</span>
+            Dernières <span class="text-minerband-cyan">actualités</span>
         </h2>
         <div class="w-full mb-4">
             <div class="h-1 mx-auto gradient w-64 opacity-25 my-0 py-0 rounded-t"></div>
@@ -303,8 +287,8 @@
         </div>
     </div>
     <div class="justify-center flex">
-        <a href="articles.html" style="background: #211361;"
-           class="text-white mx-auto lg:mx-0 hover:underline font-bold rounded-full my-6 py-4 px-8 shadow-lg focus:outline-none focus:shadow-outline transform transition hover:scale-105 duration-300 ease-in-out">
+        <a href="articles.html"
+           class="bg-minerband text-white mx-auto lg:mx-0 hover:underline font-bold rounded-full my-6 py-4 px-8 shadow-lg focus:outline-none focus:shadow-outline transform transition hover:scale-105 duration-300 ease-in-out">
             Parcourir tous les articles
         </a>
     </div>
