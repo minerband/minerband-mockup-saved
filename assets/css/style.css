@@ -15,3 +15,9 @@ h1 {
 .gradient {
     background: radial-gradient(at top left, #6BC4CA -10%, #211361 22%, #211361 72%, #422665 100%);
 }
+
+@media screen and (max-width:767px) {
+    .gradient {
+        background: radial-gradient(at top left, #211361 72%, #422665 100%);
+    }
+}
