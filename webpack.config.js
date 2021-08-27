@@ -27,7 +27,7 @@ Encore
      * and one CSS file (e.g. app.css) if your JavaScript imports CSS.
      */
     .addEntry('app', './assets/js/app.js')
-    //.addEntry('page1', './assets/page1.js')
+    .addEntry('homepage', './assets/js/pages/homepage.js')
     //.addEntry('page2', './assets/page2.js')
     // .addStyleEntry('font', './assets/css/font.css')
     // When enabled, Webpack "splits" your files into smaller pieces for greater optimization.
@@ -59,7 +59,7 @@ Encore
 
 // enables Sass/SCSS support
 //.enableSassLoader()
-
+    .enableVueLoader()
 // uncomment if you use TypeScript
 //.enableTypeScriptLoader()
 
