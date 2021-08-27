@@ -1,0 +1,17 @@
+{
+  "dependencies": {
+    "@symfony/webpack-encore": "^1.5.0",
+    "webpack-notifier": "^1.6.0"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.3.3",
+    "glob-all": "^3.2.1",
+    "path": "^0.12.7",
+    "postcss-loader": "^6.1.1",
+    "purgecss-webpack-plugin": "^4.0.3",
+    "tailwindcss": "^2.2.7"
+  },
+  "scripts": {
+    "watch": "encore dev --watch"
+  }
+}
